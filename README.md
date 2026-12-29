@@ -26,7 +26,7 @@ The files are attached to the [releases](../../releases). They are the parts of 
 The lyrics alignment model is a derivative work of **Omnilingual ASR** (`omniASR-CTC-300M`):
 
 - Copyright 2025 (c) Meta Platforms, Inc. and affiliates.
-- Licensed under the Apache License, Version 2.0. A copy is in [LICENSE](LICENSE) and is attached to every release. It is also available at <http://www.apache.org/licenses/LICENSE-2.0>.
+- Licensed under the Apache License, Version 2.0. The full text is in [LICENSE](LICENSE) and the original notice in [COPYRIGHT](COPYRIGHT); both are attached to every release. It is also available at <http://www.apache.org/licenses/LICENSE-2.0>.
 - Original model: <https://huggingface.co/facebook/omniASR-CTC-300M>. Source code: <https://github.com/facebookresearch/omnilingual-asr>. The original project does not include a NOTICE file.
 
 **The files have been modified.** Changes made for Lyrebird:
